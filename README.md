@@ -8,11 +8,11 @@
 
 # 2B-remote-agent
 
-An experimental remote system management and telemetry framework consisting of a modular WinAPI C client and a Python `asyncio` server.
+An experimental remote system management and telemetry framework consisting of a modular C client that uses the Windows API and a Python `asyncio` server.
 
 ## Overview
 
-The Windows client connects to the server over TCP (default `127.0.0.1:8080`), sends a system-information snapshot, then streams keyboard events. The server accepts multiple clients and saves timestamped records to a separate log for each connection.
+The Windows client connects to the server over TCP (default `127.0.0.1:8080`), sends a system information snapshot, and then streams keyboard events. The server accepts multiple clients and saves timestamped records to a separate log for each connection.
 
 **Current scope:** the Windows client sends system information and keyboard events. CPU, memory, disk, network, process, and service events are synthetic simulator data. Remote command execution is not implemented.
 
